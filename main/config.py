@@ -66,6 +66,10 @@ class Config:
         self.vis_dir = osp.join(self.vis_dir, 'subject_' + str(self.subject))
         self.log_dir = osp.join(self.log_dir, 'subject_' + str(self.subject))
         self.result_dir = osp.join(self.result_dir, 'subject_' + str(self.subject))
+        make_folder(self.model_dir)
+        make_folder(self.vis_dir)
+        make_folder(self.log_dir)
+        make_folder(self.result_dir)
 
 cfg = Config()
 
